@@ -1,0 +1,11 @@
+ControlId,EvidenceFile,Reviewer,ReviewDate,ComplianceStatus,Status,Comments
+CC6.1.1,mfa_policy_screenshot.png,Sarah Johnson,2024-03-15,COMPLIANT,complete,MFA policy properly configured for all admin users
+CC6.1.2,root_mfa_config.pdf,  Mike Chen  ,2024-03-18,COMPLIANT,complete,Root account MFA enabled with hardware token
+CC6.2.1,encryption_audit_report.xlsx,Sarah Johnson,,NON_COMPLIANT,in_progress,S3 buckets missing encryption - remediation in progress
+CC6.3.1,network_segmentation_diagram.pdf,Alex Rodriguez,2024-03-20,compliant,Complete,Network properly segmented with security groups
+CC6.7.1,logging_configuration.json,Sarah Johnson,2024-03-22,COMPLIANT,complete,CloudTrail and VPC Flow Logs properly configured
+CC7.1.1,backup_verification.pdf,  Mike Chen  ,2024-03-10,NON_COMPLIANT,pending,Backup testing failed - need to investigate restore process
+CC7.2.1,incident_response_plan.docx,Alex Rodriguez,2024-03-25,COMPLIANT,complete,IR plan updated and tested quarterly
+CC8.1.1,vulnerability_scan_results.pdf,Sarah Johnson,2024-03-28,non_compliant,In Progress,Critical vulnerabilities found in web application
+CC8.1.2,patch_management_report.xlsx,Mike Chen,2024-03-30,COMPLIANT,complete,All systems patched within SLA requirements
+A1.2.1,access_review_spreadsheet.xlsx,Alex Rodriguez,,COMPLIANT,pending,Quarterly access review completed but documentation missing

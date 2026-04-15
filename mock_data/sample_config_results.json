@@ -1,0 +1,74 @@
+[
+  {
+    "ConfigRuleName": "s3-bucket-server-side-encryption-enabled",
+    "ComplianceType": "NON_COMPLIANT",
+    "ResourceType": "AWS::S3::Bucket",
+    "ResourceId": "temp-uploads-unencrypted",
+    "ConfigRuleInvokedTime": "2024-03-25T10:30:00.000Z",
+    "ResultRecordedTime": "2024-03-25T10:30:15.000Z",
+    "Annotation": "The S3 bucket temp-uploads-unencrypted does not have server-side encryption enabled."
+  },
+  {
+    "ConfigRuleName": "s3-bucket-server-side-encryption-enabled",
+    "ComplianceType": "NON_COMPLIANT",
+    "ResourceType": "AWS::S3::Bucket",
+    "ResourceId": "legacy-system-exports",
+    "ConfigRuleInvokedTime": "2024-03-28T08:15:00.000Z",
+    "ResultRecordedTime": "2024-03-28T08:15:12.000Z",
+    "Annotation": "The S3 bucket legacy-system-exports does not have server-side encryption enabled."
+  },
+  {
+    "ConfigRuleName": "s3-bucket-server-side-encryption-enabled",
+    "ComplianceType": "COMPLIANT",
+    "ResourceType": "AWS::S3::Bucket",
+    "ResourceId": "prod-financial-reports",
+    "ConfigRuleInvokedTime": "2024-03-20T14:00:00.000Z",
+    "ResultRecordedTime": "2024-03-20T14:00:08.000Z",
+    "Annotation": "The S3 bucket prod-financial-reports has server-side encryption enabled."
+  },
+  {
+    "ConfigRuleName": "iam-user-mfa-enabled",
+    "ComplianceType": "NON_COMPLIANT",
+    "ResourceType": "AWS::IAM::User",
+    "ResourceId": "legacy-service-user",
+    "ConfigRuleInvokedTime": "2024-03-20T14:15:00.000Z",
+    "ResultRecordedTime": "2024-03-20T14:15:05.000Z",
+    "Annotation": "The IAM user legacy-service-user does not have MFA enabled."
+  },
+  {
+    "ConfigRuleName": "iam-user-mfa-enabled",
+    "ComplianceType": "NON_COMPLIANT",
+    "ResourceType": "AWS::IAM::User",
+    "ResourceId": "developer-john",
+    "ConfigRuleInvokedTime": "2024-03-22T09:45:00.000Z",
+    "ResultRecordedTime": "2024-03-22T09:45:03.000Z",
+    "Annotation": "The IAM user developer-john does not have MFA enabled."
+  },
+  {
+    "ConfigRuleName": "iam-user-mfa-enabled",
+    "ComplianceType": "COMPLIANT",
+    "ResourceType": "AWS::IAM::User",
+    "ResourceId": "admin-sarah",
+    "ConfigRuleInvokedTime": "2024-03-15T16:20:00.000Z",
+    "ResultRecordedTime": "2024-03-15T16:20:02.000Z",
+    "Annotation": "The IAM user admin-sarah has MFA enabled."
+  },
+  {
+    "ConfigRuleName": "encrypted-volumes",
+    "ComplianceType": "NON_COMPLIANT",
+    "ResourceType": "AWS::EC2::Volume",
+    "ResourceId": "vol-0123456789abcdef0",
+    "ConfigRuleInvokedTime": "2024-03-18T11:30:00.000Z",
+    "ResultRecordedTime": "2024-03-18T11:30:07.000Z",
+    "Annotation": "The EBS volume vol-0123456789abcdef0 is not encrypted."
+  },
+  {
+    "ConfigRuleName": "encrypted-volumes",
+    "ComplianceType": "COMPLIANT",
+    "ResourceType": "AWS::EC2::Volume",
+    "ResourceId": "vol-fedcba9876543210f",
+    "ConfigRuleInvokedTime": "2024-03-12T09:15:00.000Z",
+    "ResultRecordedTime": "2024-03-12T09:15:04.000Z",
+    "Annotation": "The EBS volume vol-fedcba9876543210f is encrypted."
+  }
+]

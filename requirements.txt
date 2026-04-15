@@ -1,0 +1,22 @@
+# GRC Python Course Dependencies
+# Updated for better Windows compatibility
+
+# AWS SDK for Python
+boto3>=1.34.0
+
+# Data processing and analysis
+pandas>=1.5.0
+
+# Excel file handling
+openpyxl>=3.1.0
+xlsxwriter>=3.1.0
+
+# Testing framework
+pytest>=7.0.0
+
+# HTTP requests
+requests>=2.28.0
+
+# Additional helpful packages for the course
+matplotlib>=3.6.0
+seaborn>=0.12.0
